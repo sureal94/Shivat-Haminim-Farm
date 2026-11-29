@@ -73,8 +73,8 @@ export const home = {
       },
       {
         icon: 'heart',
-        title: 'Holistic Health',
-        text: 'Nature, movement, healthy food and meaningful activity come together to support wellbeing and create positive experiences.',
+        title: 'Herbs & Seasonal Crops',
+        text: 'Nature, movement, healthy food and meaningful activity come together around growing herbs and seasonal crops, and create positive experiences.',
       },
       {
         icon: 'accessibility',
@@ -93,13 +93,13 @@ export const home = {
     paragraphs: [
       'Connection to nature has real benefits for mental and emotional wellbeing. In caring for people with special needs, attention is often placed on physical and cognitive support, yet emotional regulation, sensory connection, and a sense of belonging are just as essential.',
       'The farm offers meaningful, hands-on work in a living environment. We begin by connecting to the earth and gently becoming comfortable in nature.',
-      'Your support helps create wheelchair-accessible gardens, an accessible farm vehicle, a greenhouse, and inclusive healing spaces, so more people can take part comfortably and with dignity.',
+      'Your support helps create wheelchair-accessible gardens, an accessible farm vehicle, a greenhouse, and inclusive farm spaces, so more people can take part comfortably and with dignity.',
     ],
     points: [
       'Wheelchair-accessible gardens',
       'An accessible farm vehicle',
       'A greenhouse for growing through the year',
-      'Inclusive healing spaces',
+      'Inclusive farm spaces',
     ],
   },
   philosophy: {
@@ -133,7 +133,7 @@ export const home = {
   fundraising: {
     heading: 'Help Us Build What Comes Next',
     intro:
-      'Your donation helps create wheelchair-accessible gardens, a greenhouse, an accessible farm vehicle, and inclusive healing spaces where people of all abilities can connect with nature and the Land of Israel.',
+      'Your donation helps create wheelchair-accessible gardens, a greenhouse, an accessible farm vehicle, and inclusive farm spaces where people of all abilities can connect with nature and the Land of Israel.',
   },
   gallery: {
     heading: 'Life at the Farm',
@@ -147,7 +147,7 @@ export const home = {
 export const about = {
   hero: {
     heading: 'About Shivat Haminim Farm',
-    text: 'A healing farm dedicated to meaningful work, nature-based wellbeing, and inclusive community for people of all abilities.',
+    text: 'A farm dedicated to meaningful agricultural work, growing with the seasons, and inclusive community for people of all abilities.',
   },
   who: {
     heading: 'Who we are',
@@ -166,7 +166,7 @@ export const about = {
   vision: {
     heading: 'Our vision',
     paragraphs: [
-      'Our vision is a world where every person, regardless of ability, has the opportunity to connect, heal, contribute, and belong through nature, community, and meaningful work.',
+      'Our vision is a world where every person, regardless of ability, has the opportunity to connect, grow, contribute, and belong through nature, community, and meaningful work.',
     ],
   },
   invitation:
@@ -174,7 +174,7 @@ export const about = {
   pillars: [
     {
       heading: 'Inclusion',
-      text: 'Our vision is a world where every person, regardless of ability, has the opportunity to connect, heal, contribute, and belong. We welcome people of all abilities, their friends, families, and visitors.',
+      text: 'Our vision is a world where every person, regardless of ability, has the opportunity to connect, grow, contribute, and belong. We welcome people of all abilities, their friends, families, and visitors.',
     },
     {
       heading: 'Nature',
@@ -185,12 +185,12 @@ export const about = {
       text: 'The farm is a place to create memories, forge friendships, and celebrate the dignity of every person. We host activities for groups and families, and we also come to you.',
     },
     {
-      heading: 'Healthy living',
-      text: 'Workshops invite people to slow down, explore the healing power of herbs, learn practical nature-based skills, and enjoy meaningful time outdoors, including harvesting food and crafting herbal remedies.',
+      heading: 'Herbs and seasonal crops',
+      text: 'Workshops invite people to slow down, work with herbs and seasonal crops, learn practical nature-based skills, and enjoy meaningful time outdoors, including planting, tending, and harvesting food.',
     },
     {
       heading: 'Accessibility',
-      text: 'The farm is being created as a wheelchair-accessible, safe space. Support helps grow accessible gardens, an accessible farm vehicle, a greenhouse, and inclusive healing spaces.',
+      text: 'The farm is being created as a wheelchair-accessible, safe space. Support helps grow accessible gardens, an accessible farm vehicle, a greenhouse, and inclusive farm spaces.',
     },
   ],
 }
@@ -213,13 +213,13 @@ export const whatWeDo = {
     },
     {
       id: 'holistic-health',
-      title: 'Holistic Health',
-      text: 'Workshops invite people to slow down, ground themselves in the earth, explore the healing power of herbs, learn practical nature-based skills, and enjoy meaningful time outdoors. Experiences may include harvesting fresh food, crafting herbal remedies, or simply soaking up the sunshine.',
+      title: 'Herbs & Seasonal Crops',
+      text: 'Workshops invite people to slow down, ground themselves in the earth, work with herbs and seasonal crops, learn practical nature-based skills, and enjoy meaningful time outdoors. Experiences may include planting, tending, and harvesting fresh food, or simply soaking up the sunshine.',
     },
     {
       id: 'accessibility',
       title: 'Accessibility',
-      text: 'The farm is being created as a wheelchair-accessible, safe space. Support helps build accessible gardens, an accessible farm vehicle, a greenhouse, and inclusive healing spaces so more people can take part.',
+      text: 'The farm is being created as a wheelchair-accessible, safe space. Support helps build accessible gardens, an accessible farm vehicle, a greenhouse, and inclusive farm spaces so more people can take part.',
     },
     {
       id: 'inclusion',
@@ -233,8 +233,8 @@ export const whatWeDo = {
     },
     {
       id: 'education',
-      title: 'Education & Healthy Living',
-      text: 'We teach sustainability and nature-based wellbeing in ways developed specifically for the needs of our community. The goal is not performance. It is connection, wellbeing, and joy.',
+      title: 'Education & Growing',
+      text: 'We teach sustainability and practical farm skills in ways developed specifically for the needs of our community. The goal is not performance. It is connection, work on the land, and joy.',
     },
   ],
 }
@@ -255,7 +255,7 @@ export const waysToHelp = {
   },
   donate: {
     heading: 'Donate',
-    text: 'Your donation helps create wheelchair-accessible gardens, a greenhouse, an accessible farm vehicle, and inclusive healing spaces where people of all abilities can connect with nature and the Land of Israel. Together, we are building a place of dignity, joy, and belonging.',
+    text: 'Your donation helps create wheelchair-accessible gardens, a greenhouse, an accessible farm vehicle, and inclusive farm spaces where people of all abilities can connect with nature and the Land of Israel. Together, we are building a place of dignity, joy, and belonging.',
   },
   visit: {
     heading: 'Visit',
@@ -263,7 +263,7 @@ export const waysToHelp = {
   },
   partnerships: {
     heading: 'Community Partnerships',
-    text: 'We collaborate with organizations, community centers, schools, municipalities, and businesses to create inclusive healing spaces, accessible gardens, therapeutic programs, and nature-based experiences. Contact us to explore how we can build something meaningful together.',
+    text: 'We collaborate with organizations, community centers, schools, municipalities, and businesses to create inclusive farm spaces, accessible gardens, agricultural programs, and nature-based experiences. Contact us to explore how we can build something meaningful together.',
   },
   other: {
     heading: 'Other Ways to Help',
@@ -311,12 +311,12 @@ export const seo = {
   about: {
     title: 'About Shivat Haminim Farm',
     description:
-      'Learn why Shivat Haminim Farm exists, a welcoming, accessible farm created so people of all abilities can reconnect with nature, community, and wellbeing.',
+      'Learn why Shivat Haminim Farm exists, a welcoming, accessible farm created so people of all abilities can reconnect with nature, community, and the land.',
   },
   whatWeDo: {
     title: 'What We Do | Shivat Haminim Farm',
     description:
-      'Gardening, holistic health, accessible nature experiences, and community activities for people of all abilities.',
+      'Gardening, herbs and seasonal crops, accessible nature experiences, and community activities for people of all abilities.',
   },
   waysToHelp: {
     title: 'Ways to Help | Shivat Haminim Farm',
@@ -334,7 +334,7 @@ export const seo = {
   donate: {
     title: 'Support Shivat Haminim Farm',
     description:
-      'Help create wheelchair-accessible gardens, a greenhouse, accessible transportation, and inclusive healing spaces.',
+      'Help create wheelchair-accessible gardens, a greenhouse, accessible transportation, and inclusive farm spaces.',
   },
   contact: {
     title: 'Visit Shivat Haminim Farm',

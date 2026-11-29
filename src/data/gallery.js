@@ -37,7 +37,7 @@ export const galleryItems = [
   {
     id: 'g6',
     src: farmImages.health,
-    alt: 'Nature-based wellbeing at the farm',
+    alt: 'Growing and harvesting at the farm',
     category: 'People',
   },
   {
