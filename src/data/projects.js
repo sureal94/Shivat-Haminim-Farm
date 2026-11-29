@@ -27,7 +27,7 @@ export const projects = [
   },
   {
     id: 'healing-spaces',
-    title: 'Inclusive Healing Spaces',
+    title: 'Inclusive Farm Spaces',
     description:
       'Help us create welcoming places on the farm where people of all abilities can slow down, feel safe, and connect with nature.',
     image: farmImages.healing,
